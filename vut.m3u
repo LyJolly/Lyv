@@ -1,0 +1,30 @@
+#EXTM3U
+#EXTINF:1 tvg-name="TPA 1" tvg-logo="https://en.wikipedia.org/wiki/TPA_1#/media/File%3ATPA1_2022.svg" group-title="Angola",TPA 1
+http://nitidez.pro/live/Domingosip/123456/911.ts
+#EXTINF:1 tvg-name="TPA 2" tvg-logo="https://en.wikipedia.org/w/index.php?title=TPA_2&wprov=rarw1#/media/File%3ATPA2_2022.svg" group-title="Angola",TPA 2
+http://nitidez.pro/live/Domingosip/123456/914.ts
+#EXTINF:1 tvg-name="TPA Notícias" tvg-logo="https://share.google/pPQwVMdpw5Mt5F2Tm" group-title="Angola",TPA Notícias
+http://nitidez.pro/live/Domingosip/123456/3912.ts
+#EXTINF:1 tvg-name="TV Zimbo" tvg-logo="https://share.google/t2DwJJqKfFaKoh8E3" group-title="Angola",TV Zimbo
+http://nitidez.pro/live/Domingosip/123456/913.ts
+#EXTINF:1 tvg-name="TV Zimbo HD" tvg-logo="https://share.google/uIaSbM5y0qHFCTG0R" group-title="Angola",TV Zimbo HD
+http://nitidez.pro/live/Domingosip/123456/1847.ts
+#EXTINF:1 tvg-name="Girassol TV" tvg-logo="https://share.google/ofOkW3DHUaS7ejFlU" group-title="Angola",Girassol TV
+http://nitidez.pro/live/Domingosip/123456/917.ts
+#EXTINF:1 tvg-name="ZAP Viva" tvg-logo="https://share.google/aDrza4ctkNQANwv60" group-title="Angola",ZAP Viva
+http://nitidez.pro/live/Domingosip/123456/3911.ts
+#EXTINF:1 tvg-name="ZAP Viva Internacional" tvg-logo="https://share.google/rz6HpsfJBz5cB0K5x" group-title="Angola",ZAP Viva Internacional
+http://nitidez.pro/live/Domingosip/123456/746789.ts
+#EXTINF:1 tvg-name="ZAP Novelas" tvg-logo="https://share.google/4lJF2ue1yjkodsXXE" group-title="Angola",ZAP Novelas
+http://nitidez.pro/live/Domingosip/123456/912.ts
+#EXTM3U
+#EXTINF:1 tvg-name="Kwenda Magic" tvg-logo="https://share.google/mQ0zDczvFNkMjHO6E" group-title="Angola",Kwenda Magic
+http://nitidez.pro/live/Domingosip/123456/916.ts
+#EXTINF:1 tvg-name="Telemundo" tvg-logo="https://share.google/BBKETmi2A2n97O81W" group-title="Angola",Telemundo
+http://nitidez.pro/live/Domingosip/123456/3595.ts
+#EXTINF:1 tvg-name="TLN Novelas" tvg-logo="https://share.google/Qof2ogvzfizfOvKln" group-title="Angola",TLN Novelas
+http://nitidez.pro/live/Domingosip/123456/1015105.ts
+#EXTINF:1 tvg-name="TLN Network" tvg-logo="https://share.google/EUjYzrgYik59GUD6w" group-title="Angola",TLN Network
+http://nitidez.pro/live/Domingosip/123456/746958.ts
+#EXTINF:1 tvg-name="TNT Novelas" tvg-logo="https://pt.wikipedia.org/wiki/TNT_Novelas#/media/Ficheiro%3ALogo_TNT_Novelas.png" group-title="Angola",TNT Novelas
+http://nitidez.pro/live/Domingosip/123456/259702.ts
